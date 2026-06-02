@@ -1,0 +1,33 @@
+[
+  {
+    "title": "CRISPR Mechanism",
+    "domain": "biology",
+    "style": "line-art",
+    "prompt": "CRISPR gene editing mechanism with DNA strand and guide RNA"
+  },
+  {
+    "title": "Molecule Reaction",
+    "domain": "chemistry",
+    "style": "paper-figure",
+    "prompt": "Organic molecule reaction pathway with catalyst and arrow"
+  },
+  {
+    "title": "Neural Network Agent",
+    "domain": "computer science",
+    "style": "flat-icon",
+    "prompt": "AI agent workflow with planner, tool call, and evaluator nodes"
+  },
+  {
+    "title": "Clinical Scan",
+    "domain": "medicine",
+    "style": "monochrome",
+    "prompt": "Medical imaging scan and diagnostic decision support"
+  },
+  {
+    "title": "Quantum Wave",
+    "domain": "physics",
+    "style": "line-art",
+    "prompt": "Quantum particle wave duality with field lines"
+  }
+]
+

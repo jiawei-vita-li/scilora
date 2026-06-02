@@ -1,0 +1,8 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='256' height='256' viewBox='0 0 256 256' role='img' aria-label='Sci Icon Studio placeholder'>
+  <rect width='256' height='256' rx='28' fill='#F1F0FF'/>
+  <g transform='translate(0 0)' fill='none' stroke='#6C63FF' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'>
+    <polygon points='128,46 196,86 196,166 128,206 60,166 60,86'/>
+  </g>
+  <text x='128' y='232' text-anchor='middle' font-family='Arial, sans-serif' font-size='16' fill='#222222'>Chemistry · line-art</text>
+  <text x='128' y='28' text-anchor='middle' font-family='Arial, sans-serif' font-size='12' fill='#222222' opacity='0.55'>mock 9EC91D</text>
+</svg>
