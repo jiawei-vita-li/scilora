@@ -1,6 +1,6 @@
 # Competitive Analysis / 竞品分析
 
-默认中文语境：对比 BioRender、Canva、Figma 插件、通用生图工具和 SVG 图标库，明确 Sci Icon Studio 的差异化定位。
+默认中文语境：对比BioRender、Canva、Figma插件、通用生图工具和SVG图标库，明确Sci Icon Studio的差异化定位。
 
 Sci Icon Studio is not a full design suite. It is a lightweight, agent-friendly scientific visual asset generator.
 

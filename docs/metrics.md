@@ -1,6 +1,6 @@
 # Metrics / 指标设计
 
-默认中文语境：本文件定义 Sci Icon Studio 的产品指标、质量指标与 demo 中的模拟展示方式。
+默认中文语境：本文件定义Sci Icon Studio的产品指标、质量指标与demo中的模拟展示方式。
 
 Sci Icon Studio is a demo, so it does not claim real commercial metrics. This document defines what should be measured in a productized version and how the demo simulates the measurement surface.
 

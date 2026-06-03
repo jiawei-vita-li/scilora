@@ -1,6 +1,6 @@
 # Roadmap / 产品路线图
 
-默认中文语境：从 public-safe demo 逐步演进到可被 Agent 和科研创作者真实使用的 AI visual tooling 产品。
+默认中文语境：从public-safe demo逐步演进到可被Agent和科研创作者真实使用的AI visual tooling产品。
 
 ## Phase 0: Public Reference Demo
 

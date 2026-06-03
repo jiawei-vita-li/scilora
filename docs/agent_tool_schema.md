@@ -1,6 +1,6 @@
-# Agent Tool Schema / Agent 工具调用协议
+# Agent Tool Schema / Agent工具调用协议
 
-默认中文语境：该 schema 展示 Dify / LangChain / 自研 Agent 如何通过结构化 JSON 调用 Sci Icon Studio。
+默认中文语境：该schema展示Dify / LangChain / 自研Agent如何通过结构化JSON调用Sci Icon Studio。
 
 ## Tool Name
 
