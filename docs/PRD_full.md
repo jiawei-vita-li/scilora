@@ -14,8 +14,8 @@
 研究 / 科研团队每天需要轻量风格统一的科研图标（实验流程、产品架构、教学幻灯片、组会 demo）。**通用 SD / Midjourney 风格漂、prompt 重写要写半天；BioRender / Biorender-likes 样式贵且 API 不开放、不能被 LLM Agent 直接调用。**
 Research and product teams use lightweight, style-consistent scientific icons every day (experiment workflows, product architectures, lecture slides, weekly-meeting demos). **Generic SD / Midjourney drift in style and need long prompt rewrites; BioRender-like tools are expensive, closed-API, and not callable from an LLM agent.**
 
-**SciLoRA** 是一份端到端 generative AI 产品化的证明：
-**SciLoRA** is a proof of end-to-end generative AI productization:
+**SciLoRA** 用于展示端到端生成式 AI 产品化能力：
+**SciLoRA** demonstrates end-to-end generative AI productization:
 
 - 5 domain × 4 style × 8 motif（生物 / 化学 / 物理 / AI / 工程）的**确定性 SVG renderer** + bilingual motif detection（中文 `移液枪 / 双螺旋 / 智能体` 也识别）+ prompt rewriter + per-style negative prompt + 风格一致性 / prompt adherence 代理评分；
 - A deterministic SVG renderer over 5 domains × 4 styles × 8 motifs (biology / chemistry / physics / AI / engineering) + bilingual motif detection (including Chinese keywords) + prompt rewriter + per-style negative prompt + style-consistency / prompt-adherence proxy scoring;
@@ -26,14 +26,14 @@ Research and product teams use lightweight, style-consistent scientific icons ev
 - 每条响应强制 `demo_mode = "placeholder_svg_no_model_call"` 诚实标记，避免被误认为真模型输出；
 - Every response is hard-tagged `demo_mode = "placeholder_svg_no_model_call"` so reviewers cannot mistake the placeholder for a real model output;
 
-- 6 条 pytest 全绿。
-- 6 pytest cases, all green.
+- 6 条 pytest 全部通过。
+- 6 pytest cases, all passing.
 
 **Phase 2** 已设计：SD 1.5 + LoRA（rank=8, α=16），用 `USE_MODEL=1` gate；CLIPScore + CLIP 风格锚相似度 + FID vs baseline；GPU bs=1 p99 延迟；可选 Dify workflow JSON。
 **Phase 2** is designed: SD 1.5 + LoRA (rank=8, α=16) gated by `USE_MODEL=1`; CLIPScore + CLIP style-anchor similarity + FID vs baseline; p99 latency at GPU batch=1; optional Dify workflow JSON.
 
-**硬边界 / Hard boundary**：定位是 **niche 自部署 + agent-callable 工具**，**不**做 BioRender 替代，**不**做大众设计工具。
-Positioning: niche, self-deployable, agent-callable; **not** a BioRender replacement, **not** a mass-market design suite.
+**产品边界 / Product boundary**：面向科研场景、**可自部署、支持 Agent 调用的垂直图标生成工具**；**不是** BioRender 替代品，**也不是**大众设计套件。
+Positioning: a focused, self-deployable, agent-callable scientific-icon tool; **not** a BioRender replacement or a mass-market design suite.
 
 ---
 
@@ -328,7 +328,7 @@ Phase 1 参考代理：本地 Streamlit 端到端 < 1 秒。Phase 1 proxy: local
 
 | Risk / 风险 | Likelihood / 概率 | Impact / 影响 | Mitigation / 缓解 |
 | --- | --- | --- | --- |
-| Reviewer mistakes placeholder for real model / 审稿人误以为占位是真模型 | High (Phase 1) / Phase 1 高 | High / 高 | `demo_mode` hard-tag + banner + README "Phase 1/2" 区分 / `demo_mode` 硬标 + banner + README 分相 |
+| Reviewer mistakes placeholder for real model / 评审者可能将占位输出误认为真实模型 | High (Phase 1) / Phase 1 高 | High / 高 | `demo_mode` hard-tag + banner + README "Phase 1/2" 区分 / 响应强制标记 `demo_mode`、界面提示与 README 阶段说明 |
 | LoRA training set licensing / LoRA 训练集许可 | Medium / 中 | High / 高 | CC0 / self-drawn / curated; manifest 公开 / 数据清单公开 |
 | User uses output to claim scientific truth / 用户拿输出当科学事实 | Medium / 中 | Medium / 中 | "Icons not facts" disclaimer in README + UI / README 与 UI 显示 |
 | Style anchor over-fits / 风格锚过拟合 | Medium / 中 | Medium / 中 | Phase 2 multi-anchor + ablation / Phase 2 多锚 + 消融 |

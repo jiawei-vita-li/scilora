@@ -1,15 +1,14 @@
 # PRD: SciLoRA — Agent-callable Scientific Icon Generator
 
-> TL;DR entry. For the full bilingual 17-section PRD see [`PRD_full.md`](PRD_full.md).
-> 简短入口。完整双语 17 章 PRD 见 [`PRD_full.md`](PRD_full.md)。
+> 概要（精简版）。完整双语 17 章 PRD 见 [`PRD_full.md`](PRD_full.md)。
 
 ## Value boundary (read first) / 价值边界（先读）
 
 This project proves **end-to-end generative AI productization** (data → LoRA → eval → API → agent workflow).
 本项目证明**端到端 generative AI 产品化能力**（数据 → LoRA → 评估 → API → Agent workflow）。
 
-It is **not** positioning against BioRender or Midjourney as a mass-market competitor. It is intentionally niche, self-deployable, and agent-callable.
-它**不是** BioRender / Midjourney 这类大众设计竞品。定位是 niche 自部署 + agent-callable。
+It is **not** positioning against BioRender or Midjourney as a mass-market competitor. It targets a focused, self-deployable, agent-callable use case.
+它**不是** BioRender / Midjourney 这类大众设计竞品，而是面向科研场景、可自部署、支持 Agent 调用的垂直图标生成工具。
 
 ## MVP (this repo) / MVP（本仓库）
 

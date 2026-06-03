@@ -31,8 +31,8 @@
 - **Streamlit ZH/EN UI** + 顶部 banner 永久写明 placeholder。
 - **Bilingual Streamlit UI** + permanent banner labeling placeholder mode.
 
-- **每条响应强制 `metadata.demo_mode = "placeholder_svg_no_model_call"`** — 测试钉住。
-- **Every response is hard-tagged `metadata.demo_mode = "placeholder_svg_no_model_call"`** — pinned by tests.
+- **每条响应强制携带 `metadata.demo_mode = "placeholder_svg_no_model_call"`**，由单元测试强制校验。
+- **Every response is hard-tagged `metadata.demo_mode = "placeholder_svg_no_model_call"`** — enforced by unit tests.
 
 - **6 条 pytest** 全部断言通过。
 - **6 pytest cases**, all green.
@@ -208,7 +208,7 @@ Documented agent tool contract:
 | Style consistency proxy | ✅ | `test_style_consistency_score_in_range` | — | Deterministic, bounded |
 | Prompt adherence proxy | ✅ | `test_prompt_adherence_score_in_range` | — | Deterministic, bounded |
 | Unknown motif → placeholder | ✅ | `test_unknown_motif_fallback` | — | Never crashes |
-| `demo_mode` metadata tag | ✅ | `test_response_carries_demo_mode_tag` | — | String value pinned |
+| `demo_mode` metadata tag | ✅ | `test_response_carries_demo_mode_tag` | — | Fixed string enforced by test |
 | FastAPI 3 endpoints | ✅ | manual (curl + Streamlit) | — | — |
 | Agent tool schema doc | ✅ | manual | — | OpenAI + Dify examples |
 | Streamlit ZH/EN UI | ✅ | manual | — | Default ZH |
@@ -224,7 +224,7 @@ Documented agent tool contract:
 
 ## 6. Evaluation methodology / 评估方法学
 
-### 6.1 Phase 1 — contract pinning / 契约钉住
+### 6.1 Phase 1 — contract validation / 契约校验
 
 Asserted by `tests/test_generator.py`. 由 `tests/test_generator.py` 断言。
 
@@ -333,7 +333,7 @@ Phase 1 verified results pin **the end-to-end product contract**: API surface, a
 | SD output style drift / SD 风格漂 | n/a (Phase 1 deterministic) | Per-style negative prompt + anchor sim metric surfaces drift / per-style 负 prompt + 锚相似度指标暴露漂移 |
 | GPU OOM / 显存爆 | n/a | Fall back to fp16 + smaller image; surface `{"status": "degraded"}` / 降到 fp16 + 小图，状态降级 |
 | User misuses output as scientific truth / 用户拿输出当科学事实 | README + UI disclaimer ("icons not facts") / README 与 UI 声明 | Same; per-tenant policy if commercialized / 同；商业化引入租户策略 |
-| User confuses placeholder with real model / 误把占位当真模型 | `demo_mode` hard-tag + banner + test pin / `demo_mode` 硬标 + banner + 测试钉住 | Banner switches when `USE_MODEL=1`; metadata changes / banner 切换 + metadata 切换 |
+| User confuses placeholder with real model / 误将占位输出当作真实模型 | `demo_mode` tag + UI banner + unit tests / `demo_mode` 强制标记 + 界面提示 + 单元测试校验 | Banner switches when `USE_MODEL=1`; metadata changes / 启用真实模型后切换提示与元数据 |
 
 ---
 
